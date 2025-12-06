@@ -1,0 +1,163 @@
+.task-item {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.task-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.task-item.pendiente {
+  border-left-color: #94A3B8;
+}
+
+.task-item.en-progreso {
+  border-left-color: #F59E0B;
+}
+
+.task-item.completa {
+  border-left-color: #10B981;
+  opacity: 0.8;
+}
+
+.task-item-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.task-checkbox {
+  flex-shrink: 0;
+}
+
+.status-btn {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #d1d5db;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.status-btn:hover {
+  transform: scale(1.1);
+}
+
+.status-btn.status-pendiente {
+  border-color: #94A3B8;
+}
+
+.status-btn.status-en-progreso {
+  border-color: #F59E0B;
+  background: #FEF3C7;
+}
+
+.status-btn.status-completa {
+  border-color: #10B981;
+  background: #10B981;
+  color: white;
+}
+
+.task-info {
+  flex: 1;
+  cursor: pointer;
+}
+
+.task-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.task-info h3.completed {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.task-category,
+.task-priority,
+.task-status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: white;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.btn-icon:hover {
+  background: #f3f4f6;
+}
+
+.btn-icon.btn-delete:hover {
+  background: #fee2e2;
+}
+
+.task-details {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.task-description {
+  margin: 0 0 10px 0;
+  color: #6b7280;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.task-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.task-dates small {
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 640px) {
+  .task-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-actions {
+    flex-direction: column;
+  }
+}
